@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Edgar Adrián Sánchez García 👋
 
-<!--
-**Edgarsanzg3/Edgarsanzg3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mathematics Undergraduate at ESPOL** | **Data Analysis & Quantitative Modeling**  
+Guayaquil, Ecuador
 
-Here are some ideas to get you started:
+I bridge rigorous mathematical foundations (statistics, probability, optimization, and numerical methods) with practical data science to solve business and financial problems. Currently focused on **data analytics, predictive modeling, and risk/financial applications** in the banking sector.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔍 Featured Work
+- **Customer Retention & P&L Simulation (GCI World — The University of Tokyo):** Built an end-to-end ML pipeline (XGBoost, ROC-AUC 0.93, 3.42x Lift) on 100k+ customer records with strict temporal leakage controls and financial sensitivity modeling (+$2.04M projected net profit, 566.5% ROI).
+- **Statistical & Geospatial Mortality Audit (INEC):** Audited 15,000+ official records in R (`tidyverse`), applying Shewhart control charts, Empirical Bayes Moran's I spatial clustering, and logistic regression.
+- **Numerical Modeling — Pursuit Curve with Moving Target:** Implemented numerical ODE solvers in Python to analyze stability, truncation errors, and asymptotic trajectories.
+
+---
+
+### 🛠️ Tech Stack
+- **Languages & Querying:** Python (`pandas`, `scikit-learn`, `XGBoost`, `matplotlib`, `seaborn`), R (`tidyverse`, spatial statistics), SQL, C#
+- **BI & Documentation:** Power BI, Microsoft Excel, RStudio, LaTeX
+
+---
+
+### 📫 Connect
+- **LinkedIn:** [linkedin.com/in/your-username](https://linkedin.com/in/your-username)
+- **Email:** edadsanc@espol.edu.ec
