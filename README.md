@@ -22,4 +22,4 @@ I bridge rigorous mathematical foundations (statistics, probability, optimizatio
 
 ### 📫 Connect
 - **LinkedIn:** [linkedin.com/in/edgar-sánchez-garcía](https://linkedin.com/in/edgar-sánchez-garcía-802b08276)
-- **Email:** edadsanc@espol.edu.ec
+- **Email:** edgaradrian.sanchezg@gmail.com
